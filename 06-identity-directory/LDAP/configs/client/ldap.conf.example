@@ -1,0 +1,7 @@
+# Configuracao LDAP do cliente
+
+# Certificados de autoridades certificadoras confiaveis
+TLS_CACERT /etc/ssl/certs/ca-certificates.crt
+
+# Exige validacao do certificado do servidor
+TLS_REQCERT demand

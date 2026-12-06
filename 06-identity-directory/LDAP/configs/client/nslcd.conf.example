@@ -1,0 +1,15 @@
+# Configuracao nslcd - Cliente LDAP
+
+uid nslcd
+gid nslcd
+
+# Servidor LDAP
+uri ldap://192.168.1.7
+
+# Base do diretorio
+base dc=linux-valley,dc=test
+
+# Comunicacao segura
+ssl start_tls
+tls_reqcert demand
+tls_cacertfile /etc/ssl/certs/ca-certificates.crt

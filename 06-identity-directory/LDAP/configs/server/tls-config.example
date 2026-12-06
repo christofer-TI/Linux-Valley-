@@ -1,0 +1,6 @@
+# OpenLDAP - Configuracao TLS
+# Configuracoes extraidas de cn=config
+
+olcTLSCACertificateFile: /etc/ldap/tls/ca.crt
+olcTLSCertificateFile: /etc/ldap/tls/ldap-server.crt
+olcTLSCertificateKeyFile: /etc/ldap/tls/ldap-server.key

@@ -1,0 +1,5 @@
+# Configuracao NSS para integracao LDAP
+
+passwd: files systemd ldap
+group:  files systemd ldap
+shadow: files ldap

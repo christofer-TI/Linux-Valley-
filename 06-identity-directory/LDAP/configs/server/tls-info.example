@@ -1,0 +1,16 @@
+# OpenLDAP - Configuracao TLS
+
+# Diretorio utilizado para armazenar os certificados
+TLS_DIR=/etc/ldap/tls
+
+# Autoridade certificadora
+CA_CERT=/etc/ldap/tls/ca.crt
+
+# Certificado do servidor
+SERVER_CERT=/etc/ldap/tls/ldap-server.crt
+
+# Chave privada do servidor
+SERVER_KEY=/etc/ldap/tls/ldap-server.key
+
+# Configuracao no ldap.conf
+TLS_CACERT=/etc/ssl/certs/ca-certificates.crt
