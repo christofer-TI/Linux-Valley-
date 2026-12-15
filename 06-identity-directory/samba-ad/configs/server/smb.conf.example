@@ -1,0 +1,16 @@
+# Exemplo de configuracao do Samba Active Directory Domain Controller
+[global]
+    dns forwarder = 1.1.1.1
+    netbios name = DC1
+    realm = LINUX-VALLEY.TEST
+    server role = active directory domain controller
+    workgroup = LINUX-VALLEY
+    idmap_ldb:use rfc2307 = yes
+
+[sysvol]
+    path = /var/lib/samba/sysvol
+    read only = No
+
+[netlogon]
+    path = /var/lib/samba/sysvol/linux-valley.test/scripts
+    read only = No
